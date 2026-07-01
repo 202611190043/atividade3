@@ -1,5 +1,5 @@
 
-int pointer = 0;
+int pointer = 0; 
 void main(){
     String nome[] = new String[20];
     float nota[] = new float[20];
